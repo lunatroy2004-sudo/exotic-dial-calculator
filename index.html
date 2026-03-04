@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Exotic Dial Calculator</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="calculator">
+        <header class="screen-wrap">
+          <div id="expression" class="expression">Ready</div>
+          <div id="screen" class="screen">000000</div>
+        </header>
+
+        <section class="dial-panel" aria-label="Rotary number input">
+          <div id="dials" class="dials"></div>
+          <p class="hint">Use mouse wheel or drag a dial to rotate digits.</p>
+        </section>
+
+        <section class="controls" aria-label="Operations">
+          <button data-op="clear" class="op danger">C</button>
+          <button data-op="back" class="op">⌫</button>
+          <button data-op="percent" class="op">%</button>
+          <button data-op="divide" class="op">÷</button>
+
+          <button data-op="plus" class="op accent">+</button>
+          <button data-op="minus" class="op accent">−</button>
+          <button data-op="multiply" class="op accent">×</button>
+          <button data-op="equals" class="op equals">=</button>
+        </section>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
